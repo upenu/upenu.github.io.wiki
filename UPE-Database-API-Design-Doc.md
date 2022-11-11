@@ -29,6 +29,8 @@ Table Size: 256 MB (general guideline)
 
 ### Schema
 
-Table Name: UPE
-
-Columns: Name, Email, Role
+CREATE TABLE member (
+  email TEXT PRIMARY KEY NOT NULL;
+  name TEXT NOT NULL;
+  position TEXT;
+);
