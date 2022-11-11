@@ -30,7 +30,12 @@ Table Size: 256 MB (general guideline)
 ### Schema
 
 CREATE TABLE member (
+
   email TEXT PRIMARY KEY NOT NULL;
+
   name TEXT NOT NULL;
+
   position TEXT;
+
 );
+
