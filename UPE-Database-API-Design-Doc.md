@@ -37,5 +37,22 @@ CREATE TABLE member (
 
   position TEXT;
 
+  committee TEXT;
+
 );
 
+### API Documentation
+
+Swagger UI Documentation found at: /docs
+
+ReDoc Documentation found at: /redoc
+
+GET /members
+
+GET /members/{memberId}
+
+POST /members
+
+DELETE /members
+
+POST /members/search
