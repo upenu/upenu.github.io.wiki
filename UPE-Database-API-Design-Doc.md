@@ -76,3 +76,27 @@ POST /candidates
 DELETE /candidates/{candidateId}
 
 POST /candidates/search
+
+GET /members
+
+GET /members/{memberId}
+
+PUT /members/{memberId}
+
+POST /members
+
+DELETE /members/{memberId}
+
+POST /members/search
+
+GET /officers
+
+GET /officers/{officerId}
+
+PUT /officers/{officerId}
+
+POST /officers
+
+DELETE /officers/{officerId}
+
+POST /officers/search
