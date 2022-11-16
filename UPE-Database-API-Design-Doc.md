@@ -42,7 +42,9 @@ CREATE TABLE upe (
 );
 
 Primary Key: email or CalNet ID (first part of email)
+
 Positions will be enums: candidate, member, officer, internal-vp, external-vp, executive-vp, finance-vp, president, + more exec?
+
 Committees will be enums: indrel, comrel, profdev, social, softdev, exec
 
 ### API Documentation
