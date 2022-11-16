@@ -29,7 +29,7 @@ Table Size: 256 MB (general guideline)
 
 ### Schema
 
-CREATE TABLE member (
+CREATE TABLE upe (
 
   email TEXT PRIMARY KEY NOT NULL;
 
@@ -41,6 +41,10 @@ CREATE TABLE member (
 
 );
 
+Primary Key: email or CalNet ID (first part of email)
+Positions will be enums: candidate, member, officer, internal-vp, external-vp, executive-vp, finance-vp, president, + more exec?
+Committees will be enums: indrel, comrel, profdev, social, softdev, exec
+
 ### API Documentation
 
 Swagger UI Documentation found at: /docs
@@ -51,8 +55,22 @@ GET /members
 
 GET /members/{memberId}
 
+PUT /members/{memberId}
+
 POST /members
 
-DELETE /members
+DELETE /members/{memberId}
 
 POST /members/search
+
+GET /candidates
+
+GET /candidates/{candidateId}
+
+PUT /candidates/{candidateId}
+
+POST /candidates
+
+DELETE /candidates/{candidateId}
+
+POST /candidates/search
