@@ -1,0 +1,1 @@
+Our main page is a bit boring right now, so it would be great if there is an animated / looping video introducing UPE on our banner or beside our introduction. It would be able to attract attention of visitors and allow them to learn more about UPE.
