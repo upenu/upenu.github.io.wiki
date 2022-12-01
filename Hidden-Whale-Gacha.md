@@ -1,0 +1,1 @@
+Create a page that has no visible user interaction on the website that leads to it, besides knowing the URL. Put a whale gacha on it, just like the one on Slack. 
