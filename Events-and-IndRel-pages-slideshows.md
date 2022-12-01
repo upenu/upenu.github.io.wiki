@@ -1,0 +1,1 @@
+Make the pictures on the Events and IndRel pages have slideshows of different UPE events and industry events, respectively, instead of one picture, similar to the slideshow on the home page. 
